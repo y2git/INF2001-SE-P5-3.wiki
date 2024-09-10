@@ -1,7 +1,6 @@
 Welcome to the INF2001-SE-P5-3 wiki!
 
-Roles:
-
+Roles: <br>
 TEAM LEAD = <br>
 FULL-STACK DEVELOPER = <br>
 QA ENGINEER = <br>
